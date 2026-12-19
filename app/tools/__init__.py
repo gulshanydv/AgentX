@@ -1,0 +1,105 @@
+"""Office automation, code-execution, and file-analysis tools for AgentX."""
+
+from app.tools.code_executor import (
+    MAX_ALLOWED_ATTEMPTS,
+    CodeExecutionResult,
+    CodeExecutor,
+    ExecutionAttempt,
+)
+from app.tools.code_generator import (
+    CodeGenerationError,
+    CodeGenerator,
+    GeneratedCode,
+    check_python_syntax,
+    extract_python_code,
+)
+from app.tools.excel_generator import (
+    ExcelGenerator,
+    ExcelSheetPlan,
+    ExcelWorkbookPlan,
+    RowFormula,
+    SummaryRow,
+    build_excel_workbook_file,
+)
+from app.tools.file_analyzer import FileAnalysisError, FileAnalysisResult, FileAnalyzer
+from app.tools.file_reader import (
+    CsvFileSummary,
+    FileReadError,
+    FileReader,
+    InvalidFileFormatError,
+    TxtFileSummary,
+    UploadedFileNotFoundError,
+    UploadedFileRecord,
+    UploadedFileStore,
+    UploadedFileSummary,
+    extract_matching_txt_lines,
+    read_csv_file,
+    read_txt_file,
+)
+from app.tools.file_storage import (
+    GeneratedFileResult,
+    OfficeGenerationError,
+    build_unique_output_path,
+    resolve_safe_file_path,
+    sanitize_filename_stem,
+)
+from app.tools.powerpoint_generator import (
+    PowerPointGenerator,
+    PresentationPlan,
+    SlideContent,
+    build_presentation_file,
+)
+from app.tools.word_generator import (
+    DocumentSection,
+    DocumentTable,
+    WordDocumentPlan,
+    WordGenerator,
+    build_word_document_file,
+)
+
+__all__ = [
+    "MAX_ALLOWED_ATTEMPTS",
+    "CodeExecutionResult",
+    "CodeExecutor",
+    "CodeGenerationError",
+    "CodeGenerator",
+    "CsvFileSummary",
+    "DocumentSection",
+    "DocumentTable",
+    "ExcelGenerator",
+    "ExcelSheetPlan",
+    "ExcelWorkbookPlan",
+    "ExecutionAttempt",
+    "FileAnalysisError",
+    "FileAnalysisResult",
+    "FileAnalyzer",
+    "FileReadError",
+    "FileReader",
+    "GeneratedCode",
+    "GeneratedFileResult",
+    "InvalidFileFormatError",
+    "OfficeGenerationError",
+    "PowerPointGenerator",
+    "PresentationPlan",
+    "RowFormula",
+    "SlideContent",
+    "SummaryRow",
+    "TxtFileSummary",
+    "UploadedFileNotFoundError",
+    "UploadedFileRecord",
+    "UploadedFileStore",
+    "UploadedFileSummary",
+    "WordDocumentPlan",
+    "WordGenerator",
+    "build_excel_workbook_file",
+    "build_presentation_file",
+    "build_unique_output_path",
+    "build_word_document_file",
+    "check_python_syntax",
+    "extract_matching_txt_lines",
+    "extract_python_code",
+    "read_csv_file",
+    "read_txt_file",
+    "resolve_safe_file_path",
+    "sanitize_filename_stem",
+]
