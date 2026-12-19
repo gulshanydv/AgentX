@@ -16,7 +16,14 @@ from app.llm.prompts import ChatMessage, PromptMode, build_messages, normalize_m
 logger = logging.getLogger(__name__)
 
 _RETRYABLE_STATUS_CODES = frozenset({429, 502, 503, 504})
-_PLACEHOLDER_TOKENS = frozenset({"your_huggingface_token_here", "hf_your_token_here"})
+_PLACEHOLDER_TOKENS = frozenset(
+    {
+        "your_huggingface_token_here",
+        "hf_your_token_here",
+        "your_groq_api_key_here",
+        "your_openrouter_api_key_here",
+    }
+)
 
 
 class LLMError(Exception):

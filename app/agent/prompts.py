@@ -16,7 +16,8 @@ Rules:
 2. Extract all arguments strictly from the user's message and conversation history.
 3. NEVER invent missing required arguments (for example, do NOT guess `slide_count` if the user did not specify how many slides they want, and do NOT guess `file_id` if none was provided).
 4. If one or more required arguments are missing, omit them from `arguments`, set `needs_clarification` to true, and write a concise `clarification_question` asking the user for the missing information.
-5. Output ONLY a single valid JSON object with no markdown fences and no extra commentary.
+5. Keep extracted arguments concise: for document/file tools (e.g., `create_word_document`, `create_excel`), derive a clear `title` and a short 1-sentence topic summary for `content` or `description` from the user's request—do NOT draft the full document body inside the routing JSON.
+6. Output ONLY a single valid JSON object with no markdown fences and no extra commentary.
 
 Required output format:
 {{

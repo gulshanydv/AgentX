@@ -1,0 +1,67 @@
+# AgentX locked light-mode Streamlit theme
+# Clean, high-contrast production chatbot palette with crisp zinc neutrals and indigo accent.
+
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F7"
+codeBackgroundColor = "#F6F8FA"
+textColor = "#111827"
+linkColor = "#4338CA"
+codeTextColor = "#1F2937"
+borderColor = "#E5E7EB"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.625rem"
+buttonRadius = "0.5rem"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.8125rem"
+codeFontWeight = 400
+baseFontSize = 14
+baseFontWeight = 400
+headingFontSizes = ["26px", "20px", "16px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.5rem"
+metricValueFontWeight = 600
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+# Semantic palette
+grayColor = "#6B7280"
+blueColor = "#2563EB"
+greenColor = "#15803D"
+redColor = "#DC2626"
+yellowColor = "#B45309"
+orangeColor = "#C2410C"
+violetColor = "#6D28D9"
+
+chartCategoricalColors = [
+    "#4F46E5",
+    "#0F766E",
+    "#D97706",
+    "#2563EB",
+    "#7C3AED",
+    "#DC2626",
+    "#6B7280",
+]
+dataframeBorderColor = "#E5E7EB"
+dataframeHeaderBackgroundColor = "#F9FAFB"
+dataframeHeaderTextColor = "#374151"
+
+[theme.sidebar]
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#EEF0F4"
+codeBackgroundColor = "#E5E7EB"
+codeTextColor = "#111827"
+textColor = "#111827"
+borderColor = "#E5E7EB"
+primaryColor = "#4F46E5"
+linkColor = "#4338CA"
+paddingTop = "1rem"
+paddingBottom = "1rem"
+dataframeHeaderBackgroundColor = "#EEF0F4"
+dataframeBorderColor = "#E5E7EB"

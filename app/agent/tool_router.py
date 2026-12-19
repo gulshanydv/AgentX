@@ -78,7 +78,7 @@ class ToolRouter:
         *,
         max_parse_retries: int = 1,
         temperature: float = 0.0,
-        max_tokens: int = 512,
+        max_tokens: int = 2048,
     ) -> None:
         self.llm_client = llm_client
         self.registry = registry
@@ -133,6 +133,13 @@ class ToolRouter:
                 max_tokens=self.max_tokens,
             )
             last_raw = llm_response.content
+            if llm_response.finish_reason == "length":
+                logger.warning(
+                    "Tool-selection output truncated (finish_reason=length, max_tokens=%d, attempt=%d/%d)",
+                    self.max_tokens,
+                    attempt + 1,
+                    self.max_parse_retries + 1,
+                )
 
             try:
                 return self.parse_selection(last_raw)
